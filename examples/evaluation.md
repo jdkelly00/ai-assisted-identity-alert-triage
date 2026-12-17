@@ -28,7 +28,3 @@ A match means both the disposition and the evidence-ID set match the answer key.
 > LAB-06 successfully signed in after the cutoff (E-S06, E-O06). Snapshot E-A06 showed the account disabled on December 12, before the December 14 sign-in.
 
 The draft also asks about account status changes and requests application activity logs. It cites the same three records. Both tickets support an escalation because the sign-in was successful and after the cutoff. Account history would help explain how the account state changed. Application logs would help establish whether someone used an application.
-
-**Interview walkthrough**
-
-> I used Python to correlate a synthetic sign-in with a scheduled offboarding cutoff and an access snapshot. A successful sign-in happened after an earlier disabled snapshot. I escalated the case and asked for account change history because the snapshot only establishes the earlier state. The baseline and AI draft cited the same records. The draft made the timeline easier to read, and I reviewed it for unsupported conclusions before using it as a handoff.
