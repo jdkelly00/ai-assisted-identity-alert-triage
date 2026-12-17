@@ -1,3 +1,7 @@
+# My evalutation
+
+I compared a Python rules-based baseline with ChatGPT-generated incident tickets across six synthetic sign-in cases. Both matched all six expected triage decisions. The baseline matched all six expected evidence-ID sets, while the AI matched four. In E-S03 and E-S04, the drafts left out the account snapshots entirely. Both decisions were still supported by the sign-in timing and whether an offboarding cutoff was available.
+
 # AI-Assisted Identity Alert Triage
 
 A Python home lab for investigating sign-ins around an account's scheduled offboarding cutoff. The lab joins fictional sign-in, offboarding, and access records, then generates a timeline and a rules-based incident ticket. A separate, manual AI step drafts a ticket from the same evidence. An analyst checks the draft and makes the disposition decision.
@@ -67,26 +71,6 @@ To see the checks in action, start with `E-S05`. Its sign-in and cutoff are the 
 
 The included `examples/ai_drafts.json` captures one ChatGPT sample prepared with this starter. It demonstrates the workflow on six synthetic cases. It is a small, single-run evaluation prepared by the same assistant that built the lab. Use synthetic records for your own run and for anything you publish.
 
-## 5. Put it on GitHub
-
-1. Sign in to [GitHub](https://github.com/), select **New repository**, and name it `ai-assisted-identity-alert-triage`. Choose **Private** while you review it, or **Public** when you're ready to use it as a portfolio link. Leave the README, license, and .gitignore initialization options unselected because you're importing a local project.
-2. From a terminal in the extracted project folder, commit the starter and push it. Replace the sample URL with the HTTPS URL shown by GitHub. Run `git status` to review the staged files before committing.
-
-   ```bash
-   git init -b main
-   git add .
-   git status
-   git commit -m "Build identity alert triage lab"
-   git remote add origin https://github.com/YOUR-USERNAME/ai-assisted-identity-alert-triage.git
-   git push -u origin main
-   ```
-
-3. Refresh the GitHub repository page and verify that the README, source files, synthetic data, tests, and examples are visible. If you publish it for employers, open the link in a signed-out browser to confirm it works.
-4. If Git prompts for your name and email before the first commit, you can set them for just this repository and retry the commit:
-
-   ```bash
-   git config user.name "Your Name"
-   git config user.email "YOUR-COMMIT-EMAIL"
    ```
 
 [GitHub's guide to adding locally hosted code](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github)
