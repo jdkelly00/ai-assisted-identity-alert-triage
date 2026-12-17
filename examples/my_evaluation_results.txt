@@ -1,0 +1,4 @@
+Rules baseline: disposition 6/6, evidence IDs 6/6
+AI draft: disposition 6/6, evidence IDs 4/6
+  E-S03: present=True, disposition_correct=True, missing IDs=['E-A03'], extra IDs=[]
+  E-S04: present=True, disposition_correct=True, missing IDs=['E-A04'], extra IDs=[]

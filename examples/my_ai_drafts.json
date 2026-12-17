@@ -1,0 +1,53 @@
+[
+{
+"case_id": "E-S01",
+"disposition": "escalate",
+"summary": "LAB-01 successfully signed in after the offboarding cutoff. A snapshot 14 minutes earlier showed the account enabled and assigned to the Contractor Portal group.",
+"evidence_ids": ["E-S01", "E-O01", "E-A01"],
+"open_questions": ["What do the Contractor Portal application activity logs show for LAB-01 at or after the sign-in?"],
+"next_step": "Escalate to the incident response team and request the Contractor Portal application activity logs."
+},
+{
+"case_id": "E-S02",
+"disposition": "review",
+"summary": "LAB-02 made a failed sign-in attempt after the offboarding cutoff. A snapshot one hour earlier showed the account disabled.",
+"evidence_ids": ["E-S02", "E-O02", "E-A02"],
+"open_questions": ["What failure reason did the sign-in logs record?"],
+"next_step": "Review the sign-in logs for the failure reason."
+},
+{
+"case_id": "E-S03",
+"disposition": "close",
+"summary": "LAB-03 successfully signed in 15 minutes before the offboarding cutoff.",
+"evidence_ids": ["E-S03", "E-O03"],
+"open_questions": [],
+"next_step": "Close this offboarding alert."
+},
+{
+"case_id": "E-S04",
+"disposition": "review",
+"summary": "LAB-04 successfully signed in. The offboarding cutoff is missing.",
+"evidence_ids": ["E-S04"],
+"open_questions": ["What is the effective offboarding cutoff date and time for LAB-04?"],
+"next_step": "Obtain the cutoff and compare it with the sign-in timestamp."
+},
+{
+"case_id": "E-S05",
+"disposition": "escalate",
+"summary": "LAB-05 successfully signed in at the exact offboarding cutoff.",
+"evidence_ids": ["E-S05", "E-O05"],
+"open_questions": ["What do the application activity logs show for LAB-05 at or after the sign-in?"],
+"next_step": "Escalate to the incident response team and request application activity logs for LAB-05."
+},
+{
+"case_id": "E-S06",
+"disposition": "escalate",
+"summary": "LAB-06 successfully signed in after the offboarding cutoff and after a snapshot showed the account disabled.",
+"evidence_ids": ["E-S06", "E-O06", "E-A06"],
+"open_questions": [
+"What changes, if any, does the account change history record between the disabled snapshot and the successful sign-in?",
+"What do the application activity logs show for LAB-06 at or after the sign-in?"
+],
+"next_step": "Escalate to the incident response team and request the account change history and application activity logs for LAB-06."
+}
+]
