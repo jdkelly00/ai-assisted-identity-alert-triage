@@ -1,0 +1,8 @@
+[
+  {"case_id": "E-S01", "disposition": "escalate", "evidence_ids": ["E-S01", "E-O01", "E-A01"]},
+  {"case_id": "E-S02", "disposition": "review", "evidence_ids": ["E-S02", "E-O02", "E-A02"]},
+  {"case_id": "E-S03", "disposition": "close", "evidence_ids": ["E-S03", "E-O03", "E-A03"]},
+  {"case_id": "E-S04", "disposition": "review", "evidence_ids": ["E-S04", "E-A04"]},
+  {"case_id": "E-S05", "disposition": "escalate", "evidence_ids": ["E-S05", "E-O05"]},
+  {"case_id": "E-S06", "disposition": "escalate", "evidence_ids": ["E-S06", "E-O06", "E-A06"]}
+]

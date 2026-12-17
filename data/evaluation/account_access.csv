@@ -1,0 +1,7 @@
+record_id,account_id,timestamp,enabled,access_group
+E-A01,LAB-01,2026-12-14T13:00:00Z,true,Contractor Portal
+E-A02,LAB-02,2026-12-14T13:00:00Z,false,
+E-A03,LAB-03,2026-12-11T21:30:00Z,true,Help Desk Wiki
+E-A04,LAB-04,2026-12-14T14:00:00Z,true,Training Reports
+E-A05,LAB-05,2026-12-11T22:05:00Z,false,
+E-A06,LAB-06,2026-12-12T12:00:00Z,false,

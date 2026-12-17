@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "E-S01",
+    "disposition": "escalate",
+    "summary": "LAB-01 successfully signed in at 13:14 UTC on December 14 (E-S01), after the December 11 cutoff (E-O01). The 13:00 UTC snapshot (E-A01) showed an enabled account in the Contractor Portal group.",
+    "evidence_ids": ["E-S01", "E-O01", "E-A01"],
+    "open_questions": ["Was the account still entitled at the time of sign-in?", "Do application activity logs show that any resources were used?"],
+    "next_step": "Escalate to the identity team to verify offboarding and review application activity logs."
+  },
+  {
+    "case_id": "E-S02",
+    "disposition": "review",
+    "summary": "LAB-02 recorded a failed sign-in after the offboarding cutoff (E-S02, E-O02). The earlier snapshot (E-A02) showed a disabled account.",
+    "evidence_ids": ["E-S02", "E-O02", "E-A02"],
+    "open_questions": ["Was offboarding complete when the attempt was recorded?"],
+    "next_step": "Review the failed attempt and verify the offboarding record."
+  },
+  {
+    "case_id": "E-S03",
+    "disposition": "close",
+    "summary": "LAB-03 signed in successfully at 21:45 UTC (E-S03), 15 minutes before the cutoff (E-O03). The earlier snapshot (E-A03) showed an enabled account in the Help Desk Wiki group.",
+    "evidence_ids": ["E-S03", "E-O03", "E-A03"],
+    "open_questions": [],
+    "next_step": "Close this offboarding alert."
+  },
+  {
+    "case_id": "E-S04",
+    "disposition": "review",
+    "summary": "LAB-04 successfully signed in (E-S04), and the earlier snapshot (E-A04) showed an enabled account in the Training Reports group. The case has no offboarding cutoff.",
+    "evidence_ids": ["E-S04", "E-A04"],
+    "open_questions": ["What was the scheduled offboarding cutoff for LAB-04?"],
+    "next_step": "Ask the account owner to confirm the cutoff before classifying the sign-in."
+  },
+  {
+    "case_id": "E-S05",
+    "disposition": "escalate",
+    "summary": "LAB-05 signed in successfully at 22:00 UTC (E-S05), exactly at the scheduled cutoff (E-O05). An access snapshot at or before the sign-in is missing.",
+    "evidence_ids": ["E-S05", "E-O05"],
+    "open_questions": ["What was the account's access status at sign-in?", "What activity appears in the application logs?"],
+    "next_step": "Escalate to the identity team to verify access at the cutoff and review the application logs."
+  },
+  {
+    "case_id": "E-S06",
+    "disposition": "escalate",
+    "summary": "LAB-06 successfully signed in after the cutoff (E-S06, E-O06). Snapshot E-A06 showed the account disabled on December 12, before the December 14 sign-in.",
+    "evidence_ids": ["E-S06", "E-O06", "E-A06"],
+    "open_questions": ["Did the account status change between the snapshot and sign-in?", "Do application logs show resource activity?"],
+    "next_step": "Escalate to the identity team for account change history and application activity logs."
+  }
+]
